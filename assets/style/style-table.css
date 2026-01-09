@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.content {
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Header row styling */
+th {
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid #333;
+}
+
+/* Data cell styling */
+td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+/* Color classes */
+.light-gray {
+    background-color: #D3D3D3;
+}
+
+.light-pink {
+    background-color: #FFB6C1;
+}
+
+.light-green {
+    background-color: #90EE90;
+}
+
+.light-blue {
+    background-color: #B0C4DE;
+}
+
+.light-yellow {
+    background-color: #FFFFE0;
+}
+
+.white {
+    background-color: #FFFFFF;
+}

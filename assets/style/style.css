@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    background-color: #bde9ef;
+    padding: 5px;
+    border-bottom: 3px solid #999;
+}
+
+.logo img {
+    width: 100px;
+    margin-left: 120px;
+}
+
+.header-text {
+    text-align: center;
+    flex: 1;
+}
+
+.header-text h1 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.header-text p {
+    font-size: 14px;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    min-height: 500px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    border-right: 2px solid #999;
+    padding: 15px;
+    text-align: center;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.box-btn {
+  border: 1px solid #000;
+    background-color: #e6193c;
+
+}
+
+.separator {
+    height: 2px;
+    width: 90%;
+    background-color: #000;
+    margin: auto;
+    margin-bottom: 5px;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 10px;
+    background-color: #e6193c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.sidebar button:hover {
+    background-color: #c41634;
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+    padding: 30px;
+}
+
+.content h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+/* FORM */
+.form {
+    width: 70%;
+    margin: auto;
+}
+
+.form-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.form-table td {
+    padding: 12px;
+    vertical-align: top;
+}
+
+.label-cell {
+    width: 100px;
+    text-align: right;
+    padding-right: 20px;
+}
+
+.label-cell label {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form-table input,
+.form-table textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.form-table input {
+    height: 30px;
+}
+
+.form-table textarea {
+    height: 100px;
+    resize: none;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #4caf50;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.submit-btn:hover {
+    background-color: #3e8e41;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #bde9ef;
+    text-align: center;
+    padding: 15px;
+    border-top: 3px solid #999;
+    font-weight: bold;
+}

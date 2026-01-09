@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hitung Gaji Karyawan</title>
+    <link rel="stylesheet" href="assets/style/style.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: white;
+        }
+
+        .gaji-wrapper {
+            width: 60%;
+            margin: 20px auto;
+        }
+
+        .gaji-table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 2px solid #333;
+        }
+
+        .gaji-table td {
+            border: 2px solid #333;
+            padding: 20px;
+            vertical-align: top;
+        }
+
+        .input-cell {
+            background-color: white;
+            width: 50%;
+        }
+
+        .output-cell {
+            background-color: white;
+            width: 50%;
+            position: relative;
+        }
+
+        .gaji-section h2 {
+            text-align: center;
+            margin: 0 0 20px 0;
+            font-size: 20px;
+        }
+
+        .gaji-section h1 {
+            margin: 0 0 20px 0;
+            font-weight: bold;
+        }
+
+        .form-group-gaji {
+            margin-bottom: 10px;
+            align-items: center;
+        }
+
+        .form-group-gaji label {
+            width: 180px;
+            font-size: 14px;
+        }
+
+        .form-group-gaji input {
+            width: 150px;
+        }
+
+        .btn-hitung {
+            padding: 2px 4px;
+            cursor: pointer;
+        }
+
+        .output-item {
+            margin-bottom: 12px;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .output-item strong {
+            font-weight: bold;
+        }
+        .head td {
+            text-align: center;
+            padding: 5px !important;
+        }
+
+        /* timpa dan streching sesuai gambar soal ya :) */
+        .output-results{
+          position: absolute;
+          top: -5px;
+          background-color: white;
+          width: 80%; 
+          height: 96%;
+          padding: 5px 15px;
+          letter-spacing: 3px;
+          border-left: #333 0.5px solid;
+        }
+    </style>
+</head>
+<body>
+    <div class="gaji-wrapper">
+        <table class="gaji-table">
+            <tr class="head">
+                <td><h4>INPUTAN</h4></td>
+                <td><h4>OUTPUT</h4></td>
+            </tr>
+            <tr>
+                <!-- INPUT SECTION -->
+                <td class="input-cell">
+                    <div class="gaji-section">
+                        <h1>Hitung Gaji Karyawan</h1>
+                        <form>
+                            <div class="form-group-gaji">
+                                <label for="gajiPokok">Gaji Pokok (Rp):</label>
+                                <input type="text" id="gajiPokok" value="5000000">
+                            </div>
+
+                            <div class="form-group-gaji">
+                                <label for="jamLembur">Jumlah Jam Lembur:</label>
+                                <input type="text" id="jamLembur" value="20">
+                            </div>
+
+                            <button type="button" class="btn-hitung" onclick="hitungGaji()">Hitung Gaji</button>
+                        </form>
+                    </div>
+                </td>
+
+                <!-- OUTPUT SECTION -->
+                <!-- timpa dan streching sesuai gambar soal ya :) -->
+                <td class="output-cell">
+                    <div class="gaji-section output-results">
+                        <div class="output-item">
+                            <span>Gaji Pokok:</span> <span id="outGajiPokok">Rp 5.000.000</span>
+                        </div>
+
+                        <div class="output-item">
+                            <span>Total Gaji Lembur:</span> <span id="outTotalLembur">Rp 400.000</span>
+                        </div>
+
+                        <div class="output-item">
+                            <span>Gaji Kotor:</span> <span id="outGajiKotor">Rp 5.400.000</span>
+                        </div>
+
+                        <div class="output-item">
+                            <span>Pajak:</span> <span id="outPajak">Rp 540.000</span>
+                        </div>
+
+                        <div class="output-item">
+                            <span>Gaji Bersih:</span> <span id="outGajiBersih">Rp 4.860.000</span>
+                        </div>
+                    </div>
+                </td>
+                <!-- timpa dan streching sesuai gambar soal ya :) -->
+            </tr>
+        </table>
+    </div>
+
+    <script src="assets/js/gaji.js"></script>
+</body>
+</html>
